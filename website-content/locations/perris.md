@@ -76,7 +76,91 @@ The growing community of Perris—home to warehouses, distribution centers, and 
 
 ---
 
+## Frequently Asked Questions
+
+### Which office is closer to Perris?
+It depends on where in Perris you're located. Our Lake Elsinore office is convenient for South Perris and Mead Valley (15-20 min), while our Corona office is better for North Perris and Val Verde (~20 min).
+
+### Do you treat occupational lung diseases?
+Yes, we have extensive experience treating occupational lung diseases common in Perris, including those from warehouse work, industrial dust exposure, and diesel particulate exposure from distribution centers.
+
+### Do you accept Medi-Cal?
+Yes, we accept Medi-Cal including Inland Empire Health Plan (IEHP) and Molina Healthcare. We also accept Medicare and most major commercial insurance plans.
+
+### What is Valley Fever and do you treat it?
+Valley Fever (coccidioidomycosis) is a fungal infection from desert soil spores common in the Inland Empire. Yes, we diagnose and treat Valley Fever, which can cause persistent cough and lung issues.
+
+### How do I get an appointment from Perris?
+Text us at 951-287-5282 (fastest) or call (951) 737-5809. We'll help you choose the most convenient office location and schedule your appointment.
+
+---
+
 ## Schedule Your Appointment
 
 📱 **Text Us** (Fastest): 951-287-5282  
 📞 **Call**: (951) 737-5809
+
+---
+
+## Schema Markup
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "Inland Pulmonary Specialists - Serving Perris",
+  "description": "Pulmonologist serving Perris, CA providing expert lung and sleep medicine care",
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "31571 Canyon Estates Dr, Suite 219",
+      "addressLocality": "Lake Elsinore",
+      "addressRegion": "CA",
+      "postalCode": "92532"
+    },
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "1157 W Grand Blvd",
+      "addressLocality": "Corona",
+      "addressRegion": "CA",
+      "postalCode": "92882"
+    }
+  ],
+  "telephone": "+19517375809",
+  "areaServed": ["Perris", "Mead Valley", "Val Verde"],
+  "medicalSpecialty": ["Pulmonary Disease", "Sleep Medicine"]
+}
+```
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which office is closer to Perris?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your location. Our Lake Elsinore office is convenient for South Perris and Mead Valley (15-20 min), while Corona is better for North Perris and Val Verde (~20 min)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you treat occupational lung diseases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we have extensive experience treating occupational lung diseases common in Perris, including those from warehouse work, industrial dust exposure, and diesel particulate exposure."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Valley Fever and do you treat it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Valley Fever is a fungal infection from desert soil spores common in the Inland Empire. Yes, we diagnose and treat Valley Fever, which can cause persistent cough and lung issues."
+      }
+    }
+  ]
+}
+```
