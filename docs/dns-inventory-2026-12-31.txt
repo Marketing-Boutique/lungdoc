@@ -1,0 +1,36 @@
+_dmarc.lungdoc.us TXT 300 "v=DMARC1; p=none; rua=mailto:rua@dmarc.cns.tools; fo=1"
+_domainconnect.lungdoc.us TXT 3600 "api.cloudflare.com/client/v4/dns/domainconnect"
+google._domainkey.lungdoc.us TXT 300 "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAgJuVRiQBtTrzKtFUYaFdo09ufBORJ1ZPy6VVEpCot0wQvGpi+Y5mUtPkgk3IAg5I51kYs00tOaPW0FNZMgAWmove2GhRQr5PjOZNsIf07zQbwPPVQ8cDJ+SulEs3eM0GlDcBrAQAc7VLDe4ufXncLM8747tMaiUH98higy+1lH5ITIe+N+R8E4sVl6N03cC7g" "6rcB7b7LYGqX79+pRf9hb74qbgmqP+fGyzyQoz5R8OLE6qPi/Z7jAgdSdwIR24dsPIItOl/8mUrlJXjVoMWbS/yecZBkFbToxDrLQNBWZmSC2cEJBF+0Qy/JG/IIGNPNZSQWWy5A8wh2Gyp4KkGewIDAQAB"
+lungdoc.us A 300 104.21.82.134
+lungdoc.us A 300 172.67.158.59
+lungdoc.us AAAA 300 2606:4700:3031::6815:5286
+lungdoc.us AAAA 300 2606:4700:3036::ac43:9e3b
+lungdoc.us CAA 3600 0 issue "comodoca.com"
+lungdoc.us CAA 3600 0 issue "digicert.com; cansignhttpexchanges=yes"
+lungdoc.us CAA 3600 0 issue "letsencrypt.org"
+lungdoc.us CAA 3600 0 issue "pki.goog; cansignhttpexchanges=yes"
+lungdoc.us CAA 3600 0 issue "ssl.com"
+lungdoc.us CAA 3600 0 issuewild "comodoca.com"
+lungdoc.us CAA 3600 0 issuewild "digicert.com; cansignhttpexchanges=yes"
+lungdoc.us CAA 3600 0 issuewild "letsencrypt.org"
+lungdoc.us CAA 3600 0 issuewild "pki.goog; cansignhttpexchanges=yes"
+lungdoc.us CAA 3600 0 issuewild "ssl.com"
+lungdoc.us MX 300 1 aspmx.l.google.com.
+lungdoc.us MX 300 10 alt3.aspmx.l.google.com.
+lungdoc.us MX 300 10 alt4.aspmx.l.google.com.
+lungdoc.us MX 300 5 alt1.aspmx.l.google.com.
+lungdoc.us MX 300 5 alt2.aspmx.l.google.com.
+lungdoc.us NS 86400 dale.ns.cloudflare.com.
+lungdoc.us NS 86400 eva.ns.cloudflare.com.
+lungdoc.us SOA 1800 dale.ns.cloudflare.com. dns.cloudflare.com. 2423640806 10000 2400 604800 1800
+lungdoc.us TXT 300 "MS=ms85547912"
+lungdoc.us TXT 300 "google-site-verification=ZF3YgFWCIQdFb-Ej4YlgpLmpNqc0Ix14tYejROQNH0A"
+lungdoc.us TXT 300 "v=spf1 include:_spf.google.com ~all"
+mail.lungdoc.us A 300 104.21.82.134
+mail.lungdoc.us A 300 172.67.158.59
+mail.lungdoc.us AAAA 300 2606:4700:3031::6815:5286
+mail.lungdoc.us AAAA 300 2606:4700:3036::ac43:9e3b
+www.lungdoc.us A 300 104.21.82.134
+www.lungdoc.us A 300 172.67.158.59
+www.lungdoc.us AAAA 300 2606:4700:3031::6815:5286
+www.lungdoc.us AAAA 300 2606:4700:3036::ac43:9e3b
